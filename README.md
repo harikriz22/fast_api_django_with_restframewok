@@ -1,0 +1,1 @@
+# fast_api_django_with_restframewok
